@@ -138,16 +138,6 @@
     ]
   },
   {
-    "project_id": "krsp-906",
-    "title": "From Faculty Intentions to Student Impact: Understanding Writing Feedback, Self-Efficacy, and Learned Helplessness",
-    "unmatched": [
-      {
-        "bucket": "required",
-        "text": "Understanding of learned helplessness (or willingness to learn)"
-      }
-    ]
-  },
-  {
     "project_id": "krsp-919",
     "title": "Hope Card Laws and Regulations Across the United States",
     "unmatched": [
@@ -162,16 +152,6 @@
       {
         "bucket": "preferred",
         "text": "Team members are expected to respond to the team leader’s emails within 72 hours, unless there is an emergency or otherwise noted by the team leader"
-      }
-    ]
-  },
-  {
-    "project_id": "krsp-947",
-    "title": "Evaluating the Protective Role of Lactobacillus Postbiotic Metabolites Against Bile Acid-Induced Genotoxic Stress in Esophageal Disease Progression",
-    "unmatched": [
-      {
-        "bucket": "required",
-        "text": "A commitment of at least 15 hours per week is required"
       }
     ]
   },

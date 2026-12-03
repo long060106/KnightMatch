@@ -49,5 +49,61 @@
     "type": "quals_changed",
     "before": null,
     "after": null
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-1102",
+    "type": "reopened",
+    "before": "full",
+    "after": "open"
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-1102",
+    "type": "spots_changed",
+    "before": 0,
+    "after": 1
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-1010",
+    "type": "reopened",
+    "before": "full",
+    "after": "open"
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-1010",
+    "type": "spots_changed",
+    "before": 0,
+    "after": 3
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-534",
+    "type": "became_full",
+    "before": "open",
+    "after": "full"
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-534",
+    "type": "spots_changed",
+    "before": 1,
+    "after": 0
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-906",
+    "type": "removed",
+    "before": null,
+    "after": null
+  },
+  {
+    "at": "2026-12-03T16:35:14Z",
+    "project_id": "krsp-947",
+    "type": "removed",
+    "before": null,
+    "after": null
   }
 ]

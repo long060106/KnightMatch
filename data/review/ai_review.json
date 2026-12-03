@@ -423,67 +423,6 @@
     ]
   },
   {
-    "project_id": "krsp-947",
-    "title": "Evaluating the Protective Role of Lactobacillus Postbiotic Metabolites Against Bile Acid-Induced Genotoxic Stress in Esophageal Disease Progression",
-    "filled": [],
-    "differs": [
-      {
-        "bucket": "preferred",
-        "text": "Wet Lab Techniques: Familiarity with basic molecular biology and histology workflows, such as mammalian cell culture, RNA extraction, qPCR, or tissue processing/sectioning",
-        "word_list": [
-          "molecular_biology",
-          "histology"
-        ],
-        "ai": [
-          "cell_culture",
-          "pcr",
-          "histology"
-        ],
-        "kind": "skill"
-      },
-      {
-        "bucket": "preferred",
-        "text": "Data Analysis & Imaging: Exposure to or interest in computational tools for data analysis (such as R programming) or digital image analysis/quantification software (such as Fiji/ImageJ)",
-        "word_list": [
-          "data_analysis",
-          "programming_basics",
-          "computer_vision"
-        ],
-        "ai": [
-          "data_analysis",
-          "r_lang"
-        ],
-        "kind": "skill"
-      },
-      {
-        "bucket": "preferred",
-        "text": "CITI Training Requirements: Successful completion of the CITI \"Responsible Conduct of Research (RCR) - Biomedical\" course, EHS course \"Bloodborne Pathogens,\" and the relevant Laboratory Animal Research/IACUC modules for mouse handling (only if interested in mice work)",
-        "word_list": [
-          "citi_training",
-          "ehs_safety",
-          "animal_handling"
-        ],
-        "ai": [
-          "citi_training"
-        ],
-        "kind": "skill"
-      },
-      {
-        "bucket": "preferred",
-        "text": "Core Competencies: Basic laboratory safety awareness, proper personal protective equipment (PPE) compliance, and strong organizational skills for documenting experimental data",
-        "word_list": [
-          "wet_lab",
-          "ehs_safety",
-          "time_management"
-        ],
-        "ai": [
-          "attention_to_detail"
-        ],
-        "kind": "skill"
-      }
-    ]
-  },
-  {
     "project_id": "krsp-949",
     "title": "A Community-Informed Cyber-Physical Simulation Framework for Aging-Related Caregiving Interaction",
     "filled": [],

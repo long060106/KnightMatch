@@ -1477,22 +1477,6 @@
       "psychology"
     ]
   },
-  "krsp-906": {
-    "key": "162f87d75caaf5f1",
-    "text_key": "8dc0cfe9ce884f23",
-    "model": "gemini-3.5-flash-lite",
-    "at": "2026-10-19T17:31:45Z",
-    "items": [
-      {
-        "kind": "interest",
-        "skills": []
-      }
-    ],
-    "topics": [
-      "psychology",
-      "education"
-    ]
-  },
   "krsp-919": {
     "key": "07ce9b7b33e93ca9",
     "text_key": "347864077ccbe1e8",
@@ -1606,63 +1590,6 @@
     "topics": [
       "arts",
       "society"
-    ]
-  },
-  "krsp-947": {
-    "key": "934c0284aae7f491",
-    "text_key": "bc38d9560b538595",
-    "model": "gemini-3.5-flash-lite",
-    "at": "2026-10-19T17:31:45Z",
-    "items": [
-      {
-        "kind": "logistics",
-        "skills": []
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "cell_culture",
-          "pcr",
-          "histology"
-        ]
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "microbiology"
-        ]
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "data_analysis",
-          "r_lang"
-        ]
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "immunology",
-          "molecular_biology",
-          "microbiology"
-        ]
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "citi_training"
-        ]
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "attention_to_detail"
-        ]
-      }
-    ],
-    "topics": [
-      "biology",
-      "health"
     ]
   },
   "krsp-949": {
