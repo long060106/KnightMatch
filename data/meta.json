@@ -1,8 +1,8 @@
 {
   "scraper_version": "0.2.0",
   "source_url": "https://knight.research.ucf.edu/project-list/",
-  "last_run_at": "2026-12-03T16:35:14Z",
-  "list_fingerprint": "99c0ff369f46e8d3",
+  "last_run_at": "2026-12-04T17:59:03Z",
+  "list_fingerprint": "9ba7fe085d42bd86",
   "baseline_at": "2026-10-17T22:19:03Z",
   "counts": {
     "listed": 43,
