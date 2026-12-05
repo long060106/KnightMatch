@@ -105,5 +105,33 @@
     "type": "removed",
     "before": null,
     "after": null
+  },
+  {
+    "at": "2026-12-05T00:58:38Z",
+    "project_id": "krsp-1106",
+    "type": "spots_changed",
+    "before": 5,
+    "after": 2
+  },
+  {
+    "at": "2026-12-05T00:58:38Z",
+    "project_id": "krsp-970",
+    "type": "reopened",
+    "before": "full",
+    "after": "open"
+  },
+  {
+    "at": "2026-12-05T00:58:38Z",
+    "project_id": "krsp-970",
+    "type": "spots_changed",
+    "before": 0,
+    "after": 1
+  },
+  {
+    "at": "2026-12-05T00:58:38Z",
+    "project_id": "krsp-970",
+    "type": "quals_changed",
+    "before": null,
+    "after": null
   }
 ]

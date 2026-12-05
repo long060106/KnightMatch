@@ -1739,15 +1739,22 @@
     ]
   },
   "krsp-970": {
-    "key": "9f31d3a6224a539b",
-    "text_key": "c9ceb2286cba75e8",
+    "key": "2f8ce4825dc56fcf",
+    "text_key": "8ba3736fe528d2aa",
     "model": "gemini-3.5-flash-lite",
-    "at": "2026-10-19T17:31:45Z",
-    "items": [],
+    "at": "2026-12-05T00:58:38Z",
+    "items": [
+      {
+        "kind": "skill",
+        "skills": [
+          "citi_training"
+        ]
+      }
+    ],
     "topics": [
-      "hci",
       "education",
-      "health"
+      "hci",
+      "society"
     ]
   },
   "krsp-972": {
