@@ -1,7 +1,7 @@
 {
   "scraper_version": "0.2.0",
   "source_url": "https://knight.research.ucf.edu/project-list/",
-  "last_run_at": "2026-12-05T00:58:38Z",
+  "last_run_at": "2026-12-06T00:05:53Z",
   "list_fingerprint": "184c4dd7bff6d5a6",
   "baseline_at": "2026-10-17T22:19:03Z",
   "counts": {
@@ -14,12 +14,12 @@
   "ai": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "requests": 2,
-    "answered": 1,
-    "cached": 42,
+    "requests": 0,
+    "answered": 0,
+    "cached": 43,
     "failed": 0,
     "waiting": 0,
-    "response_format": "json_object",
+    "response_format": null,
     "message": null
   }
 }
