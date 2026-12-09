@@ -481,18 +481,28 @@
   },
   {
     "project_id": "krsp-968",
-    "title": "Preventing Falls Using a Person Centered Approach",
+    "title": "Development and Validation of the Healthy Living Index for Senior Living Communities",
     "filled": [],
     "differs": [
       {
         "bucket": "preferred",
-        "text": "We are looking for students willing to travel to these community centers to work directly with participants by assisting with data collections, as well as students to help with remote data entry",
+        "text": "We are looking for students willing to travel to senior living communities to work directly with participants by assisting with participant recruitment, data collections, and data entry",
         "word_list": [
           "human_subjects",
           "data_cleaning"
         ],
+        "ai": [],
+        "kind": "logistics"
+      },
+      {
+        "bucket": "preferred",
+        "text": "Data collection will involve administering questionnaires and physical function and cognitive assessments",
+        "word_list": [
+          "surveys"
+        ],
         "ai": [
-          "human_subjects"
+          "surveys",
+          "data_cleaning"
         ],
         "kind": "skill"
       }
@@ -517,7 +527,7 @@
   },
   {
     "project_id": "krsp-1010",
-    "title": "Enhanced Supervisory Control of Autonomous, AI-enabled Systems",
+    "title": "Enhanced Supervisory Control of Autonomous, AI-Enabled Systems",
     "filled": [],
     "differs": [
       {

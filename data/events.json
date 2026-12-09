@@ -133,5 +133,36 @@
     "type": "quals_changed",
     "before": null,
     "after": null
+  },
+  {
+    "at": "2026-12-09T21:00:32Z",
+    "project_id": "krsp-1010",
+    "type": "spots_changed",
+    "before": 3,
+    "after": 4
+  },
+  {
+    "at": "2026-12-09T21:00:32Z",
+    "project_id": "krsp-1133",
+    "type": "new",
+    "before": null,
+    "after": {
+      "status": "full",
+      "open_spots": 0
+    }
+  },
+  {
+    "at": "2026-12-09T21:00:32Z",
+    "project_id": "krsp-1038",
+    "type": "quals_changed",
+    "before": null,
+    "after": null
+  },
+  {
+    "at": "2026-12-09T21:00:32Z",
+    "project_id": "krsp-968",
+    "type": "quals_changed",
+    "before": null,
+    "after": null
   }
 ]

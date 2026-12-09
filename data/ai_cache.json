@@ -1,9 +1,9 @@
 {
   "krsp-1010": {
-    "key": "eccb030ce4b15b40",
-    "text_key": "17c22ed061094d85",
+    "key": "2e9b5b6d28b9881f",
+    "text_key": "6fb5c340e0994497",
     "model": "gemini-3.5-flash-lite",
-    "at": "2026-10-19T17:31:45Z",
+    "at": "2026-12-09T21:00:32Z",
     "items": [
       {
         "kind": "skill",
@@ -636,6 +636,17 @@
       "devices_robotics",
       "health",
       "hci"
+    ]
+  },
+  "krsp-1133": {
+    "key": "62c874736d948a0e",
+    "text_key": "bc9e2997948e551b",
+    "model": "gemini-3.5-flash-lite",
+    "at": "2026-12-09T21:00:32Z",
+    "items": [],
+    "topics": [
+      "psychology",
+      "education"
     ]
   },
   "krsp-534": {
@@ -1700,15 +1711,11 @@
     ]
   },
   "krsp-968": {
-    "key": "519aa0749a863c31",
-    "text_key": "5bc0264e2dd8e91f",
+    "key": "d6cb9d9cf4592b1f",
+    "text_key": "39ee6f3c77ada3f5",
     "model": "gemini-3.5-flash-lite",
-    "at": "2026-10-19T17:31:45Z",
+    "at": "2026-12-09T21:00:32Z",
     "items": [
-      {
-        "kind": "logistics",
-        "skills": []
-      },
       {
         "kind": "skill",
         "skills": [
@@ -1722,19 +1729,13 @@
       {
         "kind": "skill",
         "skills": [
-          "human_subjects"
-        ]
-      },
-      {
-        "kind": "skill",
-        "skills": [
-          "surveys"
+          "surveys",
+          "data_cleaning"
         ]
       }
     ],
     "topics": [
       "health",
-      "exercise",
       "psychology"
     ]
   },
