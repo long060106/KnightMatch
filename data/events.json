@@ -164,5 +164,26 @@
     "type": "quals_changed",
     "before": null,
     "after": null
+  },
+  {
+    "at": "2026-12-11T03:29:12Z",
+    "project_id": "krsp-723",
+    "type": "reopened",
+    "before": "full",
+    "after": "open"
+  },
+  {
+    "at": "2026-12-11T03:29:12Z",
+    "project_id": "krsp-723",
+    "type": "spots_changed",
+    "before": 0,
+    "after": 2
+  },
+  {
+    "at": "2026-12-11T03:29:12Z",
+    "project_id": "krsp-1012",
+    "type": "spots_changed",
+    "before": 2,
+    "after": 1
   }
 ]
